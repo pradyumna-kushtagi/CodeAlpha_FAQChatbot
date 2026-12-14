@@ -1,0 +1,66 @@
+[
+  {
+    "question": "How can I track my order?",
+    "answer": "Open the Orders page in your account and select the order. The tracking number and live status are shown there. A tracking link is also emailed once the order ships."
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days. Remote locations may take up to 7 business days."
+  },
+  {
+    "question": "How much does shipping cost?",
+    "answer": "Shipping is free on orders above Rs. 499. Below that, standard shipping costs Rs. 49 and express shipping costs Rs. 99."
+  },
+  {
+    "question": "Do you deliver outside India?",
+    "answer": "Currently we deliver only within India. International shipping will be added soon."
+  },
+  {
+    "question": "How can I return a product?",
+    "answer": "Go to Orders, select the item, and choose Return. Pick a pickup slot and we will collect the product from your address. Returns are accepted within 7 days of delivery."
+  },
+  {
+    "question": "What is your refund policy?",
+    "answer": "Refunds are issued to your original payment method within 5 to 7 business days after the returned product passes our quality check."
+  },
+  {
+    "question": "Can I exchange a product for a different size or colour?",
+    "answer": "Yes. Choose Exchange instead of Return on the Orders page. Exchanges are free and are subject to stock availability."
+  },
+  {
+    "question": "How can I cancel my order?",
+    "answer": "You can cancel from the Orders page any time before the order is shipped. After shipping, you can refuse delivery or use the return option once it arrives."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept credit and debit cards, UPI, net banking, popular wallets, and cash on delivery for eligible orders."
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Yes, cash on delivery is available on orders up to Rs. 5000 at most pin codes. A small handling fee of Rs. 30 applies."
+  },
+  {
+    "question": "My payment failed but money was deducted. What should I do?",
+    "answer": "Do not worry. The deducted amount is automatically refunded to your account within 5 to 7 business days. If it does not arrive, contact support with your transaction ID."
+  },
+  {
+    "question": "How do I apply a discount coupon?",
+    "answer": "Enter the coupon code in the Apply Coupon box on the cart page before payment. Only one coupon can be used per order."
+  },
+  {
+    "question": "How can I change my delivery address?",
+    "answer": "You can edit the address from the Orders page before the order is shipped. After shipping, the address cannot be changed."
+  },
+  {
+    "question": "I received a damaged or wrong product. What now?",
+    "answer": "We are sorry about that. Report it from the Orders page within 48 hours of delivery with a photo, and we will arrange a free replacement or a full refund."
+  },
+  {
+    "question": "How do I create an account or reset my password?",
+    "answer": "Click Sign Up to create an account with your email or phone number. To reset a password, choose Forgot Password on the login page and follow the link sent to your email."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "Email support@example.com or call 1800-000-000 between 9 AM and 9 PM, Monday to Saturday. Live chat is also available on the website."
+  }
+]
